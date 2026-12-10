@@ -1,0 +1,218 @@
+/* All colors follow the active Obsidian theme. No global overrides. */
+.kc-view {
+  padding: var(--size-4-4);
+  color: var(--text-normal);
+  background: var(--background-primary);
+  overflow: auto;
+}
+.kc-view h2 {
+  font-size: var(--font-ui-medium);
+  overflow-wrap: anywhere;
+  margin: 0 0 var(--size-4-4);
+}
+.kc-toolbar,
+.kc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-4-2);
+  align-items: center;
+}
+.kc-toolbar {
+  margin-bottom: var(--size-4-4);
+}
+.kc-toolbar input {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+.kc-toolbar select {
+  max-width: 100%;
+}
+.kc-count,
+.kc-muted {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+.kc-count {
+  margin: var(--size-4-3) 0;
+}
+.kc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 120px), 1fr));
+  gap: var(--size-4-3);
+}
+.kc-tile {
+  min-width: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.kc-tile:hover {
+  border-color: var(--background-modifier-border-hover);
+}
+.kc-tile .kc-card-open {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: var(--size-4-3);
+  height: auto;
+  min-height: 150px;
+  width: 100%;
+  flex: 1;
+  padding: var(--size-4-3);
+  text-align: start;
+  white-space: normal;
+  color: var(--text-normal);
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+.kc-tile .kc-card-open:hover {
+  background: var(--background-modifier-hover);
+}
+.kc-tile h3 {
+  font-size: var(--font-ui-small);
+  line-height: 1.5;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.kc-summary {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+.kc-tile h3,
+.kc-summary {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.kc-tile h3 {
+  -webkit-line-clamp: 2;
+}
+.kc-summary {
+  -webkit-line-clamp: 3;
+  overflow-wrap: anywhere;
+}
+.kc-tile .kc-file-action {
+  margin: 0 var(--size-4-3) var(--size-4-3);
+  align-self: start;
+  font-size: var(--font-ui-smaller);
+  max-width: calc(100% - 24px);
+  white-space: normal;
+  height: auto;
+  padding: 4px 6px;
+}
+.kc-empty {
+  color: var(--text-muted);
+  padding: var(--size-4-4);
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: var(--radius-m);
+}
+.kc-modal {
+  width: min(760px, 90vw);
+}
+.kc-modal .modal-title {
+  overflow-wrap: anywhere;
+}
+.kc-editor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-3);
+}
+.kc-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-2);
+  font-size: var(--font-ui-small);
+}
+.kc-field input,
+.kc-field textarea {
+  width: 100%;
+}
+.kc-field textarea {
+  resize: vertical;
+  min-height: 150px;
+  font-family: var(--font-text);
+}
+.kc-sources {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-2);
+  margin-bottom: var(--size-4-3);
+}
+.kc-sources > button {
+  white-space: normal;
+  height: auto;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.kc-source-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--size-4-2);
+}
+.kc-source-row span {
+  flex: 1 1 200px;
+  overflow-wrap: anywhere;
+  font-size: var(--font-ui-small);
+}
+.kc-view .kc-error,
+.kc-modal .kc-error {
+  color: var(--text-error);
+  overflow-wrap: anywhere;
+  font-size: var(--font-ui-small);
+}
+.kc-issues {
+  margin-bottom: var(--size-4-3);
+}
+.kc-detail-body,
+.kc-preview {
+  overflow-wrap: anywhere;
+  padding: var(--size-4-3) 0;
+}
+.kc-detail-body pre,
+.kc-preview pre {
+  overflow-x: auto;
+}
+.kc-detail-body img,
+.kc-preview img {
+  max-width: 100%;
+}
+.kc-modal .kc-actions {
+  margin-top: var(--size-4-4);
+}
+.kc-modal [hidden] {
+  display: none;
+}
+.kc-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-4-2);
+}
+.kc-view .kc-actions {
+  margin-bottom: var(--size-4-3);
+}
+.kc-practice {
+  max-width: 760px;
+  margin: var(--size-4-4) auto;
+  padding: var(--size-4-6);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+  overflow-wrap: anywhere;
+}
+.kc-answer {
+  margin-bottom: var(--size-4-4);
+}
+.kc-answer img {
+  max-width: 100%;
+}
+.kc-answer pre {
+  overflow-x: auto;
+}

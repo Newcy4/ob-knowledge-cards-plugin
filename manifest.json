@@ -1,0 +1,9 @@
+{
+  "id": "knowledge-cards",
+  "name": "KnowledgeCards",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.10",
+  "description": "把文章提炼为普通 Markdown 知识卡片，随时浏览与回忆。",
+  "author": "KnowledgeCards",
+  "isDesktopOnly": true
+}
